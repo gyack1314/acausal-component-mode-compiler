@@ -1,0 +1,70 @@
+{
+  "step": 1,
+  "start": 0,
+  "until": 8,
+  "observations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "cases": [
+    {
+      "id": "valid-transition",
+      "modes": [
+        [
+          0,
+          "idle"
+        ],
+        [
+          4,
+          "exchange"
+        ]
+      ],
+      "inputs": [
+        [
+          0,
+          307
+        ],
+        [
+          6,
+          312
+        ]
+      ]
+    },
+    {
+      "id": "initial-conflict",
+      "modes": [
+        [
+          0,
+          "idle"
+        ],
+        [
+          2,
+          "joined"
+        ]
+      ],
+      "inputs": [
+        [
+          0,
+          307
+        ]
+      ]
+    },
+    {
+      "id": "isolated",
+      "model": "models/isolated.eq",
+      "modes": [
+        [
+          0,
+          "all"
+        ]
+      ],
+      "inputs": []
+    }
+  ]
+}

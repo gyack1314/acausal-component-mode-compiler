@@ -1,0 +1,8 @@
+{
+  "files": {
+    "library/basic.eq": "90d3c6ab01079c421f917f27b5e21b138452a178712a3ee3518d80d0fcabb946",
+    "models/isolated.eq": "f2591e99c2a474b3c1bf47e727c88dc1742a5cca398b7aac7d23c40c76bb468b",
+    "models/rack.eq": "be66d6d311cf6cdbf4580d2ed8418bdcffc4ec99497e15f5f5869cfb662a820d",
+    "trials.json": "17209266eeba18c021be51a591abc2776ca7bcdc9cdc0be71125ded11c12a10c"
+  }
+}
